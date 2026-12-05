@@ -7,7 +7,6 @@ Low-level C/C++ and systems engineer based in Munich, Germany (30+ years of expe
 Currently looking for part-time engineering work in Munich (**4 days/week, ideally 24–28 hours**) with a short commute or sensible hybrid setup.
 
 * **Live Robot Demo:** [robot.smithjack.net](https://robot.smithjack.net)
-* **Contact:** smith.jack.sidman@gmail.com
 
 ---
 
